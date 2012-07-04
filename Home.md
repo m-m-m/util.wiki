@@ -8,8 +8,8 @@ This is the start page of the projects Wiki.
 
 Here you will find:
 * this wiki 
-* [issues](../../issues)
-* [milestones](../../issues/milestones)
+* [issues](issues)
+* [milestones](issues/milestones)
 
 For the wiki pages (see TitleIndex) here are some entry points:
 
