@@ -1,0 +1,46 @@
+# External Bugs
+
+Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
+
+## Maven
+* [MFINDBUGS-81](http://jira.codehaus.org/browse/MFINDBUGS-81) - Unable to provide references to "resources"
+* [MNG-4161](http://jira.codehaus.org/browse/MNG-4161) - possibility to omit version in dependency of same project
+* [MNG-2971](http://jira.codehaus.org/browse/MNG-2971) - Variables are not replaced into installed pom file
+* [MSITE-177](http://jira.codehaus.org/browse/MSITE-177) - Docs are not updated if only site.xml changed
+* FIXED [MNG-4184](http://jira.codehaus.org/browse/MNG-4184 - maven fails with cyclic dependency
+* [SUREFIRE-560](http://jira.codehaus.org/browse/SUREFIRE-560) - tests with @Ignore are treated as "unsuccessful"
+* [SUREFIRE-562](http://jira.codehaus.org/browse/SUREFIRE-562) - Exorbitant long site-build since surefire 2.4
+* FIXED [MOJO-1368](http://jira.codehaus.org/browse/MOJO-1368)- unable to find resource 'VM_global_library.vm'
+* [MJAVADOC-245](http://jira.codehaus.org/browse/MJAVADOC-245) - Aggregate does not work
+* FIXED [MCHECKSTYLE-105](http://jira.codehaus.org/browse/MCHECKSTYLE-105 - Update to Checkstyle 5.0
+* [MCHANGELOG-67](http://jira.codehaus.org/browse/MCHANGELOG-67 - Add parameter to allow errors during build (for offline mode)
+* FIXED [MNG-2741](http://jira.codehaus.org/browse/MNG-2741 - Meaningless error message: "Error transferring file"
+* FIXED [MSOURCES-44](http://jira.codehaus.org/browse/MSOURCES-44 - If project doesn't contain sources (contains only test sources) source:jar will fail
+* [MECLIPSE-469](http://jira.codehaus.org/browse/MECLIPSE-469 - CLONE -mark contents of "target" directory as derived
+* [MNG-3385](http://jira.codehaus.org/browse/MNG-3385) - PluginManagement does not work for report-plugins
+* [MCHANGES-190](http://jira.codehaus.org/browse/MCHANGES-190) - HTML in changes.xml stopped working
+* [MNG-2172](http://jira.codehaus.org/browse/MNG-2172) - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
+* [PLXUTILS-37](http://jira.codehaus.org/browse/PLXUTILS-37) - Ability to pick items from a list in a property declaration.
+* [MNG-2496](http://jira.codehaus.org/browse/MNG-2496 - dependencyManagement not used for dependencies in plugin section.
+
+##M2E
+* [382797](https://bugs.eclipse.org/bugs/show_bug.cgi?id=382797) - Getting "Could not transfer artifact" for artifacts already in local repo
+* [373023](https://bugs.eclipse.org/bugs/show_bug.cgi?id=373023) - Build path specifies execution environment JavaSE-1.x
+
+##Checkstyle
+* [1671882](http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1671882&group_id=29721) - Throwable occured (generic Exceptions)
+* [2791544](http://sourceforge.net/tracker/?func=detail&atid=397078&aid=2791544&group_id=29721) - Custom javadoc tags ...
+* [29721](http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1155921&group_id=29721) - RequireThis requires adding "this." to static members
+
+##Eclipse
+* [128661](https://bugs.eclipse.org/bugs/show_bug.cgi?id=128661) - Completion on type in javadoc formal references should not add import
+* [383942](https://bugs.eclipse.org/bugs/show_bug.cgi?id=383942) - [formatter] Javadoc formatter bugs (extra whitespaces and wrapped periods)
+* [252120](https://bugs.eclipse.org/bugs/show_bug.cgi?id=252120) - raw type diagnostic not coherent with javac one
+* FIXED [281609](https://bugs.eclipse.org/bugs/show_bug.cgi?id=281609) - "Javadoc: Invalid reference" warning for @link to Java package
+
+##Subclipse
+* FIXED [923](http://subclipse.tigris.org/issues/show_bug.cgi?id=923 - Unable to rename/refactor java file with svn:keywords
+
+##Java
+* [4910812](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812) - Enhance Hot Code Replacement
+* 1059797 - Duplicate Method in Class.getDeclaredMethods() if return type overridden
