@@ -13,7 +13,7 @@ Here you will find:
 * [sourcecode](.)
 
 For the wiki pages (see TitleIndex) here are some entry points:
-* [ExternalBugs](ExternalBugs)
-* [LoggerApis](LoggerApis)
-* [SoftwarePatents](SoftwarePatents)
+* [ExternalBugs](wiki/ExternalBugs)
+* [LoggerApis](wiki/LoggerApis)
+* [SoftwarePatents](wiki/SoftwarePatents)
 
