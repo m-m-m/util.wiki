@@ -30,9 +30,9 @@ Now after we migrated to slf4j we regret our decision. It is causing trouble whe
 that depend on it in different versions. In this case commons-logging was better. As simple interface as API that
 never changed over the time.
 
-> SLF4J: The requested version 1.6 by your slf4j binding is not compatible with [1.5.5, 1.5.6, 1.5.7, 1.5.8, 1.5.9, 1.5.10, 1.5.11]
-> SLF4J: See http://www.slf4j.org/codes.html#version_mismatch for further details.
-> Exception in thread "main" java.lang.NoSuchMethodError: org.slf4j.helpers.MessageFormatter.format(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)Lorg/slf4j/helpers/FormattingTuple;
+    SLF4J: The requested version 1.6 by your slf4j binding is not compatible with [1.5.5, 1.5.6, 1.5.7, 1.5.8, 1.5.9, 1.5.10, 1.5.11]
+    SLF4J: See http://www.slf4j.org/codes.html#version_mismatch for further details.
+    Exception in thread "main" java.lang.NoSuchMethodError: org.slf4j.helpers.MessageFormatter.format(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)Lorg/slf4j/helpers/FormattingTuple;
 
 This seems to be by design:
 http://www.slf4j.org/faq.html#compatibility
