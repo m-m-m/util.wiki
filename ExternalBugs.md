@@ -39,7 +39,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [281609](https://bugs.eclipse.org/bugs/show_bug.cgi?id=281609) - "Javadoc: Invalid reference" warning for @link to Java package
 
 ##Subclipse
-* FIXED [923](http://subclipse.tigris.org/issues/show_bug.cgi?id=923 - Unable to rename/refactor java file with svn:keywords
+* FIXED [923](http://subclipse.tigris.org/issues/show_bug.cgi?id=923) - Unable to rename/refactor java file with svn:keywords
 
 ##Java
 * [4910812](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812) - Enhance Hot Code Replacement
