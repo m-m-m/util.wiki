@@ -12,16 +12,16 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [SUREFIRE-562](http://jira.codehaus.org/browse/SUREFIRE-562) - Exorbitant long site-build since surefire 2.4
 * FIXED [MOJO-1368](http://jira.codehaus.org/browse/MOJO-1368)- unable to find resource 'VM_global_library.vm'
 * [MJAVADOC-245](http://jira.codehaus.org/browse/MJAVADOC-245) - Aggregate does not work
-* FIXED [MCHECKSTYLE-105](http://jira.codehaus.org/browse/MCHECKSTYLE-105 - Update to Checkstyle 5.0
+* FIXED [MCHECKSTYLE-105](http://jira.codehaus.org/browse/MCHECKSTYLE-105) - Update to Checkstyle 5.0
 * [MCHANGELOG-67](http://jira.codehaus.org/browse/MCHANGELOG-67 - Add parameter to allow errors during build (for offline mode)
-* FIXED [MNG-2741](http://jira.codehaus.org/browse/MNG-2741 - Meaningless error message: "Error transferring file"
-* FIXED [MSOURCES-44](http://jira.codehaus.org/browse/MSOURCES-44 - If project doesn't contain sources (contains only test sources) source:jar will fail
-* [MECLIPSE-469](http://jira.codehaus.org/browse/MECLIPSE-469 - CLONE -mark contents of "target" directory as derived
+* FIXED [MNG-2741](http://jira.codehaus.org/browse/MNG-2741) - Meaningless error message: "Error transferring file"
+* FIXED [MSOURCES-44](http://jira.codehaus.org/browse/MSOURCES-44) - If project doesn't contain sources (contains only test sources) source:jar will fail
+* [MECLIPSE-469](http://jira.codehaus.org/browse/MECLIPSE-469) - CLONE -mark contents of "target" directory as derived
 * [MNG-3385](http://jira.codehaus.org/browse/MNG-3385) - PluginManagement does not work for report-plugins
 * [MCHANGES-190](http://jira.codehaus.org/browse/MCHANGES-190) - HTML in changes.xml stopped working
 * [MNG-2172](http://jira.codehaus.org/browse/MNG-2172) - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
 * [PLXUTILS-37](http://jira.codehaus.org/browse/PLXUTILS-37) - Ability to pick items from a list in a property declaration.
-* [MNG-2496](http://jira.codehaus.org/browse/MNG-2496 - dependencyManagement not used for dependencies in plugin section.
+* [MNG-2496](http://jira.codehaus.org/browse/MNG-2496) - dependencyManagement not used for dependencies in plugin section.
 
 ##M2E
 * [382797](https://bugs.eclipse.org/bugs/show_bug.cgi?id=382797) - Getting "Could not transfer artifact" for artifacts already in local repo
