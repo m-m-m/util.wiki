@@ -1,6 +1,7 @@
 # Project History
 
-##
+## 2012-07-05
+Migrated codebase, issues and wiki from sourceforge to github as soureforge announced to [retire hosted apps on 2012-09-01](http://sourceforge.net/blog/hosted-apps-retirement/).
 ## 2010-12-07
 Released mmm-util-core in version 2.0.1 and mmm-search as well as mmm-content-parser in version 1.0.1.
 ## 2010-11-22
