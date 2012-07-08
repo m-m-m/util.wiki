@@ -1,5 +1,4 @@
-* auto-gen TOC:
-{:toc}
+'[[_TOC_]]
 
 # Frequently Asked Questions (FAQ)
 
