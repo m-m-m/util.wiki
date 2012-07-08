@@ -1,7 +1,7 @@
-# Frequently Asked Questions (FAQ)
-
-* This will become a table of contents (this text will be scraped).
+* auto-gen TOC:
 {:toc}
+
+# Frequently Asked Questions (FAQ)
 
 ## Q1
 A1
