@@ -5,5 +5,6 @@
 * [Issues](issues)
 * [Milestones](issues/milestones)
 * [[Sourcecode|..]]
+* [[ExternalBugs]]
 * [[LoggerApis]]
 * [[SoftwarePatents]]
