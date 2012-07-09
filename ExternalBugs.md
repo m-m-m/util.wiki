@@ -38,9 +38,6 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [252120](https://bugs.eclipse.org/bugs/show_bug.cgi?id=252120) - raw type diagnostic not coherent with javac one
 * FIXED [281609](https://bugs.eclipse.org/bugs/show_bug.cgi?id=281609) - "Javadoc: Invalid reference" warning for @link to Java package
 
-##Subclipse
-* FIXED [923](http://subclipse.tigris.org/issues/show_bug.cgi?id=923) - Unable to rename/refactor java file with svn:keywords
-
 ##GWT
 * [[6919|http://code.google.com/p/google-web-toolkit/issues/detail?id=6919]] - Compliation time java.lang.IncompatibleClassChangeError
 * [[3404|http://code.google.com/p/google-web-toolkit/issues/detail?id=3404]] - 	Support Class.getSimpleName()
