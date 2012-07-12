@@ -4,6 +4,7 @@ This project aims to produce high quality software. Therefore it is very importa
 The project is using [[maven|http://maven.apache.org]] as build- and management-tool. Therefore the maven conventions apply to this project. If you are NOT familiar with maven please read the following guides: 
 * [[Getting started|http://maven.apache.org/guides/getting-started/index.html]]
 * [[Project layout|http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html]]
+
 ## Code Style
 The code produced by this project follows a common code-style. To check these rules, configurations for checkstyle and eclipse are provided (see Setup). Further there are additional rules to follow:
 * Names for classes and interfaces are english words that describe the type briefly. They are in the typical caml case (e.g. AbstractWidget). Shortcuts and acronyms are NOT capitalized as part of names (e.g. XmlUtil and NOT XMLUtil).
