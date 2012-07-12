@@ -39,10 +39,10 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [281609](https://bugs.eclipse.org/bugs/show_bug.cgi?id=281609) - "Javadoc: Invalid reference" warning for @link to Java package
 
 ##GWT
-* [[6919|http://code.google.com/p/google-web-toolkit/issues/detail?id=6919]] - Compliation time java.lang.IncompatibleClassChangeError
+* RESOLVED [[6919|http://code.google.com/p/google-web-toolkit/issues/detail?id=6919]] - Compliation time java.lang.IncompatibleClassChangeError
 * [[3404|http://code.google.com/p/google-web-toolkit/issues/detail?id=3404]] - 	Support Class.getSimpleName()
-* [[Can't use slf4j on hosted mode|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!msg/google-web-toolkit/yighPQFjIIc/2k74KEbP-HQJ]]
-* [[Server class could not be found in the web app|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!topic/google-web-toolkit/fl-vHvCB3gI]]
+* WORKAROUND [[Can't use slf4j on hosted mode|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!msg/google-web-toolkit/yighPQFjIIc/2k74KEbP-HQJ]]
+* FIXED [[Server class could not be found in the web app|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!topic/google-web-toolkit/fl-vHvCB3gI]]
 
 ##Java
 * [4910812](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812) - Enhance Hot Code Replacement
