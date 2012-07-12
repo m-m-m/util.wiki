@@ -21,7 +21,8 @@ While such definition is easily agreed by most developers it is still very unpre
 ## Packages
 The projects package namespace is ``net.sf.mmm``. All packages should be sub-packages of this namespace. Each logical unit of code declares a specific package (say ``net.sf.mmm.foo``) and is devided into the following subpackages:
 
-* ``api``<br/>contains the API and consists of interfaces and exception classes. It may also contain simple container classes (e.g. event-classes or maybe java-beans). Once released, this API should be stable. It may be extended but existing types and methods should NOT be changed or removed.
+* ``api``
+ contains the API and consists of interfaces and exception classes. It may also contain simple container classes (e.g. event-classes or maybe java-beans). Once released, this API should be stable. It may be extended but existing types and methods should NOT be changed or removed.
     The ``api`` code must NOT import classes from ``base`` or ``impl`` packages.
 * ``base`` contains the basic implementation of the API. It is typically the common bridge between the API and exchangeable implementations. Therefore it contains abstract classes that implement parts of the API that are NOT intended to be realized in a different way. If someone outside this project wants to write a custom implementation, he is supposed to extend these classes rather than directly implementing the API interfaces. If in some specific circumstance the API has to be extended, compatibility can be gained by covering this in the base implementation.
     Additionally base packages may contain non-abstract classes or simple implementations that can be instantiated by end-users directly. However they should be used via the API afterwards and such classes are potentially less stable than the API.
