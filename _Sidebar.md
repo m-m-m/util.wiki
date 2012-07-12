@@ -1,7 +1,8 @@
 * [[Project Home|http://m-m-m.sourceforge.net/maven]]
 * [[Wiki Home|Home]]
-* [[History]]
+* [[GetInvolved]]
 * [[FAQ]]
+* [[History]]
 * [Issues](issues)
 * [Milestones](issues/milestones)
 * [[Sourcecode|..]]
