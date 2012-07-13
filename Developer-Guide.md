@@ -111,7 +111,7 @@ try {
 } finally {
   sourceStream.close();
 }</pre>
-However, this is still problematic as an exception during transfer may be lost if ``close()`` will cause an exception.
+However, this is still problematic as an exception during transfer may be lost if ``close()`` will also cause an exception.
 This is a design flaw of java that has been somewhat corrected in java7. Until then we already support this with ``NlsThrowable``.
 ### Transactions
 The above also applies to transactions of sessions that have to be closed. The difference is that you will get into trouble way faster if your code is wrong.
@@ -123,11 +123,11 @@ If you want to load a resource from the classpath do NOT use the following code-
     MyClass.class.getResourceAsStream("org/mypackage/my-resource.xml");</pre>
 This will NOT work properly in every environment such as some application-servers or frameworks that deal with special class-loaders. Instead use ``net.sf.mmm.util.resource.ClasspathResource`` as following: 
 <pre>DataResource resource = 
-    new ClasspathResource(org.mypackage.MyClass.class, "my-resource.xml", false);
+    new ClasspathResource(org.mypackage.MyClass.class.getPackage(), "my-resource.xml");
 InputStream resourceStream = resource.openStream();</pre>
 
 ## Concurrency
-In non-functional programming languages it is NOT always easy to deal with concurrent access to shared objects. Please avoid ``static`` without ``final``. If you design a class always consider if it is possible to do something in a thread-safe way. On the other hand never assume that some implementation is thread-safe if NOT explicitly specified in the JavaDoc.
+In non-functional programming languages it is complicated to deal with concurrent access as you have shared resources. Please avoid ``static`` without ``final``. If you design a class always consider if it is possible to do something in a thread-safe way. On the other hand never assume that some implementation is thread-safe if NOT explicitly specified in the JavaDoc or annotated via ``@Singleton`` or ``@Stateless``.
 
 ## Tests
 For each sub-project module-tests should verify the integrity of the code. Therefore JUnit and its extensions are used. Maven (surefire) is used to verify the unit-tests during the build process. The test-results and test-coverage are generated as report per sub-project on the web-site. It is hard to reach a high coverage but this is a goal of the project to increase the coverage continuously.
