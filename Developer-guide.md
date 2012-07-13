@@ -115,9 +115,11 @@ try {
 The garbage-collector is a fine thing, but anyways it does NOT prevent you from creating memory-holes in your software. Therefore you should carefully dereference objects that are no longer needed. This especially applies to objects stored in collections. If you use a map to cache objects you need to ensure that the cache size can only grow to a defined maximum and objects can still be dereferenced using weak- or soft-references. 
 ### Classpath-Resources
 If you want to load a resource from the classpath do NOT use the following code-style: 
-<pre>InputStream resourceStream = MyClass.class.getResourceAsStream("org/mypackage/my-resource.xml");</pre>
+<pre>InputStream resourceStream = 
+    MyClass.class.getResourceAsStream("org/mypackage/my-resource.xml");</pre>
 This will NOT work properly in every environment such as some application-servers or frameworks that deal with special class-loaders. Instead use ``net.sf.mmm.util.resource.ClasspathResource`` as following: 
-<pre>DataResource resource = new ClasspathResource(org.mypackage.MyClass.class, "my-resource.xml", false);
+<pre>DataResource resource = 
+    new ClasspathResource(org.mypackage.MyClass.class, "my-resource.xml", false);
 InputStream resourceStream = resource.openStream();</pre>
 
 ## Concurrency
