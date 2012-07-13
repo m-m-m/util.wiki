@@ -27,5 +27,101 @@ The projects package namespace is ``net.sf.mmm``. All packages should be sub-pac
 * ``-`` The package itself (example was ``net.sf.mmm.foo``) may also contain classes. This can be an NlsBundle that contains messages that can be localized. Such class should only be used by code below this package.
 
 Each of these sub-packages may be devided into further sub-sub-packages (say ``net.sf.mmm.foo.api.bar``) if desireable according to size and complexity. The implementation (``net.sf.mmm.foo.impl``) can be bundled in a seperate module. In such case the ``api`` and base is typically bundled in an api module (``mmm-foo-api``) while the ``impl`` is in a separate module (``mmm-foo-impl``). Within ``mmm-util`` the ``impl`` will NOT be separated while it should be separated in other modules. If there are multiple implementations for different aspects that each consist of various classes, they should be separated as well. This applies for java-packages (``net.sf.mmm.foo.impl.aspect1``) as well as for modules (``mmm-foo-impl-aspect1``).
-Users should only use the API what can easily be checked via the import statements (should contain ``api``, should NOT contain ``base`` and especially NOT ``impl``). This NOT only applies to external users but also to other code of this project, though NOT always possible. A container framework is (to be) used for creating instances of API interfaces. Testcases or very simple applications may directly create and setup implementations (from an ``impl``) package if using such framework would be overdosed.
-The following table illustrates which packages (first column) may reference (import) which other packages (top-row). With reference we are NOT talking about javadoc ``@link`` tags. 
+Users should only use the API what can easily be checked via the import statements (should contain ``api``, should NOT contain ``base`` and especially NOT ``impl``). This NOT only applies to external users but also to other code of this project, though NOT always possible. A container framework is (to be) used for creating instances of API interfaces. Test-cases or very simple applications may directly create and setup implementations (from an ``impl``) package if using such framework would be overdosed.
+The following table illustrates which packages (first column) may reference (import) which other packages (top-row). With reference we are NOT talking about JavaDoc ``@link`` tags. 
+<table border="0" class="bodyTable">
+  <tr>
+    <th align="right">reference -&gt;</th>
+    <th>foo</th>
+    <th>foo.api</th>
+    <th>foo.base</th>
+    <th>foo.impl</th>
+    <th>bar.api</th>
+    <th>bar.base</th>
+    <th>bar.impl</th>
+  </tr>
+  <tr>
+    <th>foo</th>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>foo.api</th>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>foo.base</th>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>X</td>
+    <td>(X)</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>foo.impl</th>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>(X)</td>
+    <td>-</td>
+  </tr>
+</table>
+
+## Utility-Classes
+For utility functions it is quite common to write some class with lots of nice static methods. While this makes it easy for the user to access the functionality it prevents an extendable design. Some simple feature may end in a complex operation where a static method is NOT a suitable solution. Therefore utilities in this project are declared by an interface (``FooUtil``) and a default implementation (``FooUtilImpl``). To make it easy for the user the implementation offeres a static ``getInstance()`` method that gets a singleton instance of the utility. However the suggested usage is to use an IoC-framework (e.g. springframework) and manage the utilities as regular components. This dual usage principle is maybe the best trade-off between ease-of-use and design for extension. 
+
+## Resources
+Java makes resource handling very easy. The trade-off is that there are many common mistakes developers do because they stop thinking about resource management. 
+### Streams
+If you deal with streams (``InputStream``, ``OutputStream``, or related stuff) please be very careful to ensure they are closed properly. Whenever an API method takes a stream as parameter, the JavaDoc must specify whether the stream is closed or not. If you want to close a stream make proper use of finally statements. The following example does NOT always close streams properly: 
+> FileInputStream sourceStream = new FileInputStream(source);
+> FileOutputStream destinationStream = new FileOutputStream(destination);
+> FileChannel sourceChannel = sourceStream.getChannel();
+> try {
+>   sourceChannel.transferTo(0, sourceChannel.size(), destinationStream.getChannel());
+> } finally {
+>   destinationStream.close();
+>   sourceStream.close();
+> }
+A correct version looks as following: 
+> FileInputStream sourceStream = new FileInputStream(source);
+> try {
+>   FileOutputStream destinationStream = new FileOutputStream(destination);
+>   try {
+>     FileChannel sourceChannel = sourceStream.getChannel();
+>     sourceChannel.transferTo(0, sourceChannel.size(), destinationStream.getChannel());
+>   } finally {
+>     destinationStream.close();
+>   }
+> } finally {
+>   sourceStream.close();
+> }
+### Dereference
+The garbage-collector is a fine thing, but anyways it does NOT prevent you from creating memory-holes in your software. Therefore you should carefully dereference objects that are no longer needed. This especially applies to objects stored in collections. If you use a map to cache objects you need to ensure that the cache size can only grow to a defined maximum and objects can still be dereferenced using weak- or soft-references. 
+### Classpath-Resources
+If you want to load a resource from the classpath do NOT use the following code-style: 
+> InputStream resourceStream = MyClass.class.getResourceAsStream("org/mypackage/my-resource.xml");
+This will NOT work properly in every environment such as some application-servers or frameworks that deal with special class-loaders. Instead use ``net.sf.mmm.util.resource.ClasspathResource`` as following: 
+> DataResource resource = new ClasspathResource(org.mypackage.MyClass.class, "my-resource.xml", false);
+> InputStream resourceStream = resource.openStream();
+
+## Concurrency
+In non-functional programming languages it is NOT always easy to deal with concurrent access to shared objects. Please avoid ``static`` without ``final``. If you design a class always consider if it is possible to do something in a thread-safe way. On the other hand never assume that some implementation is thread-safe if NOT explicitly specified in the JavaDoc.
+
+## Tests
+For each sub-project module-tests should verify the integrity of the code. Therefore JUnit and its extensions are used. Maven (surefire) is used to verify the unit-tests during the build process. The test-results and test-coverage are generated as report per sub-project on the web-site. It is hard to reach a high coverage but this is a goal of the project to increase the coverage continuously.
