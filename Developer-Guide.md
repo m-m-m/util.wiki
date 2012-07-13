@@ -111,6 +111,10 @@ try {
 } finally {
   sourceStream.close();
 }</pre>
+However, this is still problematic as an exception during transfer may be lost if ``close()`` will cause an exception.
+This is a design flaw of java that has been somewhat corrected in java7. Until then we already support this with ``NlsThrowable``.
+### Transactions
+The above also applies to transactions of sessions that have to be closed. The difference is that you will get into trouble way faster if your code is wrong.
 ### Dereference
 The garbage-collector is a fine thing, but anyways it does NOT prevent you from creating memory-holes in your software. Therefore you should carefully dereference objects that are no longer needed. This especially applies to objects stored in collections. If you use a map to cache objects you need to ensure that the cache size can only grow to a defined maximum and objects can still be dereferenced using weak- or soft-references. 
 ### Classpath-Resources
