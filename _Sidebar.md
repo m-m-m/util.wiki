@@ -3,6 +3,7 @@
 * [[Get Involved|Get-Involved]]
 * [[FAQ]]
 * [[Developer-Guide]]
+* [[Roadmap]]
 * [[History]]
 * [Issues](issues)
 * [Milestones](issues/milestones)
