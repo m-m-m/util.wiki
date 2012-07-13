@@ -89,38 +89,41 @@ For utility functions it is quite common to write some class with lots of nice s
 Java makes resource handling very easy. The trade-off is that there are many common mistakes developers do because they stop thinking about resource management. 
 ### Streams
 If you deal with streams (``InputStream``, ``OutputStream``, or related stuff) please be very careful to ensure they are closed properly. Whenever an API method takes a stream as parameter, the JavaDoc must specify whether the stream is closed or not. If you want to close a stream make proper use of finally statements. The following example does NOT always close streams properly: 
-<pre>FileInputStream sourceStream = new FileInputStream(source);
-FileOutputStream destinationStream = new FileOutputStream(destination);
-FileChannel sourceChannel = sourceStream.getChannel();
-try {
-  sourceChannel.transferTo(0, sourceChannel.size(), destinationStream.getChannel());
-} finally {
-  destinationStream.close();
-  sourceStream.close();
-}</pre>
-A correct version looks as following: 
-<pre>FileInputStream sourceStream = new FileInputStream(source);
-try {
-  FileOutputStream destinationStream = new FileOutputStream(destination);
-  try {
+    FileInputStream sourceStream = new FileInputStream(source);
+    FileOutputStream destinationStream = new FileOutputStream(destination);
     FileChannel sourceChannel = sourceStream.getChannel();
-    sourceChannel.transferTo(0, sourceChannel.size(), destinationStream.getChannel());
-  } finally {
-    destinationStream.close();
-  }
-} finally {
-  sourceStream.close();
-}</pre>
+    try {
+      sourceChannel.transferTo(0, sourceChannel.size(), destinationStream.getChannel());
+    } finally {
+      destinationStream.close();
+      sourceStream.close();
+    }
+
+A correct version looks as following: 
+    FileInputStream sourceStream = new FileInputStream(source);
+    try {
+      FileOutputStream destinationStream = new FileOutputStream(destination);
+      try {
+        FileChannel sourceChannel = sourceStream.getChannel();
+        sourceChannel.transferTo(0, sourceChannel.size(), destinationStream.getChannel());
+      } finally {
+        destinationStream.close();
+      }
+    } finally {
+      sourceStream.close();
+    }
+
 ### Dereference
 The garbage-collector is a fine thing, but anyways it does NOT prevent you from creating memory-holes in your software. Therefore you should carefully dereference objects that are no longer needed. This especially applies to objects stored in collections. If you use a map to cache objects you need to ensure that the cache size can only grow to a defined maximum and objects can still be dereferenced using weak- or soft-references. 
 ### Classpath-Resources
 If you want to load a resource from the classpath do NOT use the following code-style: 
-<pre>InputStream resourceStream = 
-    MyClass.class.getResourceAsStream("org/mypackage/my-resource.xml");</pre>
+    InputStream resourceStream = 
+        MyClass.class.getResourceAsStream("org/mypackage/my-resource.xml");
+
 This will NOT work properly in every environment such as some application-servers or frameworks that deal with special class-loaders. Instead use ``net.sf.mmm.util.resource.ClasspathResource`` as following: 
-<pre>DataResource resource = 
-    new ClasspathResource(org.mypackage.MyClass.class, "my-resource.xml", false);
-InputStream resourceStream = resource.openStream();</pre>
+    DataResource resource = 
+        new ClasspathResource(org.mypackage.MyClass.class, "my-resource.xml", false);
+    InputStream resourceStream = resource.openStream();
 
 ## Concurrency
 In non-functional programming languages it is NOT always easy to deal with concurrent access to shared objects. Please avoid ``static`` without ``final``. If you design a class always consider if it is possible to do something in a thread-safe way. On the other hand never assume that some implementation is thread-safe if NOT explicitly specified in the JavaDoc.
