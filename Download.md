@@ -1,0 +1,2 @@
+# Download
+MMM is still under development and therefore no complete download package is available. However the subprojects that have already been released are available via the central [[maven repository|http://repo1.maven.org/maven2/net/sf/m-m-m/]].
