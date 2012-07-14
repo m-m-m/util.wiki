@@ -8,6 +8,6 @@
 * [Issues](issues)
 * [Milestones](issues/milestones)
 * [[Sourcecode|..]]
-* [[ExternalBugs]]
+* [[External-Bugs]]
 * [[LoggerApis]]
 * [[SoftwarePatents]]
