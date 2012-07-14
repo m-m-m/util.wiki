@@ -9,7 +9,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [MSITE-177](http://jira.codehaus.org/browse/MSITE-177) - Docs are not updated if only site.xml changed
 * FIXED [MNG-4184](http://jira.codehaus.org/browse/MNG-4184) - maven fails with cyclic dependency
 * [SUREFIRE-560](http://jira.codehaus.org/browse/SUREFIRE-560) - tests with @Ignore are treated as "unsuccessful"
-* [SUREFIRE-562](http://jira.codehaus.org/browse/SUREFIRE-562) - Exorbitant long site-build since surefire 2.4
+* FIXED [SUREFIRE-562](http://jira.codehaus.org/browse/SUREFIRE-562) - Exorbitant long site-build since surefire 2.4
 * FIXED [MOJO-1368](http://jira.codehaus.org/browse/MOJO-1368)- unable to find resource 'VM_global_library.vm'
 * [MJAVADOC-245](http://jira.codehaus.org/browse/MJAVADOC-245) - Aggregate does not work
 * FIXED [MCHECKSTYLE-105](http://jira.codehaus.org/browse/MCHECKSTYLE-105) - Update to Checkstyle 5.0
