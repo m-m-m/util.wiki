@@ -5,4 +5,7 @@ In order to build the [[projects maven site|http://m-m-m.sourceforge.net/]] foll
 * call ``mvn site``
 * call ``mvn site:stage-deploy -DstagingDirectory=target/staging``
 * review the result in ``target/staging``
-* rsync the result to sourceforge
+* create a new shell at sourceforge
+``ssh -t hohwille,m-m-m@shell.sourceforge.net create``
+* synchronize the result to sourceforge
+``rsync -rvzP --delete <source> hohwille@shell.sourceforge.net:./htdocs/``
