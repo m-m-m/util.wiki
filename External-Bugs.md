@@ -22,6 +22,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [MNG-2172](http://jira.codehaus.org/browse/MNG-2172) - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
 * [PLXUTILS-37](http://jira.codehaus.org/browse/PLXUTILS-37) - Ability to pick items from a list in a property declaration.
 * [MNG-2496](http://jira.codehaus.org/browse/MNG-2496) - dependencyManagement not used for dependencies in plugin section.
+* [SCM-585](http://jira.codehaus.org/browse/SCM-585) - "repository cannot be null" on ScmManager.makeProviderScmRepository(String, File)
 
 ##M2E
 * [382797](https://bugs.eclipse.org/bugs/show_bug.cgi?id=382797) - Getting "Could not transfer artifact" for artifacts already in local repo
