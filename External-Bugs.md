@@ -13,7 +13,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [MOJO-1368](http://jira.codehaus.org/browse/MOJO-1368)- unable to find resource 'VM_global_library.vm'
 * NOT-A-BUG [MJAVADOC-245](http://jira.codehaus.org/browse/MJAVADOC-245) - Aggregate does not work
 * FIXED [MCHECKSTYLE-105](http://jira.codehaus.org/browse/MCHECKSTYLE-105) - Update to Checkstyle 5.0
-* [MCHANGELOG-67](http://jira.codehaus.org/browse/MCHANGELOG-67 - Add parameter to allow errors during build (for offline mode)
+* [MCHANGELOG-67](http://jira.codehaus.org/browse/MCHANGELOG-67) - Add parameter to allow errors during build (for offline mode)
 * FIXED [MNG-2741](http://jira.codehaus.org/browse/MNG-2741) - Meaningless error message: "Error transferring file"
 * FIXED [MSOURCES-44](http://jira.codehaus.org/browse/MSOURCES-44) - If project doesn't contain sources (contains only test sources) source:jar will fail
 * [MECLIPSE-469](http://jira.codehaus.org/browse/MECLIPSE-469) - CLONE -mark contents of "target" directory as derived
