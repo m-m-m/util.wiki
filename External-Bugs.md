@@ -11,7 +11,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [SUREFIRE-560](http://jira.codehaus.org/browse/SUREFIRE-560) - tests with @Ignore are treated as "unsuccessful"
 * FIXED [SUREFIRE-562](http://jira.codehaus.org/browse/SUREFIRE-562) - Exorbitant long site-build since surefire 2.4
 * FIXED [MOJO-1368](http://jira.codehaus.org/browse/MOJO-1368)- unable to find resource 'VM_global_library.vm'
-* [MJAVADOC-245](http://jira.codehaus.org/browse/MJAVADOC-245) - Aggregate does not work
+* NOT-A-BUG [MJAVADOC-245](http://jira.codehaus.org/browse/MJAVADOC-245) - Aggregate does not work
 * FIXED [MCHECKSTYLE-105](http://jira.codehaus.org/browse/MCHECKSTYLE-105) - Update to Checkstyle 5.0
 * [MCHANGELOG-67](http://jira.codehaus.org/browse/MCHANGELOG-67 - Add parameter to allow errors during build (for offline mode)
 * FIXED [MNG-2741](http://jira.codehaus.org/browse/MNG-2741) - Meaningless error message: "Error transferring file"
