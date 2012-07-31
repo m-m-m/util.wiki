@@ -5,7 +5,7 @@
 * [[Developer-Guide]]
 * [[Roadmap]]
 * [[History]]
-* [Issues](issues)
+* [Issues](../issues)
 * [Milestones](../issues/milestones)
 * [[Sourcecode|..]]
 
