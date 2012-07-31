@@ -6,7 +6,7 @@
 * [[Roadmap]]
 * [[History]]
 * [Issues](issues)
-* [Milestones](issues/milestones)
+* [Milestones](../issues/milestones)
 * [[Sourcecode|..]]
 
 Meta-Wiki
