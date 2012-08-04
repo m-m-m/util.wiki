@@ -1,4 +1,4 @@
-* [[Project Home|http://m-m-m.sourceforge.net/maven]]
+* [[Project Home|http://m-m-m.sourceforge.net]]
 * [[Wiki Home|Home]]
 * [[Get Involved|Get-Involved]]
 * [[FAQ]]
