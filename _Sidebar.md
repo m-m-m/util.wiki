@@ -4,6 +4,7 @@
 * [[FAQ]]
 * [[Developer-Guide]]
 * [[Roadmap]]
+* [[Glossary]]
 * [[History]]
 * [Issues](../issues)
 * [Milestones](../issues/milestones)
