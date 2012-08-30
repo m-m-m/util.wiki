@@ -2,7 +2,7 @@
 
 The Multi-Media-Manager (MMM) is a generic application plattform and a enterprise content management system (ECMS) with custom modules for multi-media management build on top.
 
-For more details about the project please visit the [m-m-m.sf.net](http://m-m-m.sourceforge.net/maven/index.html).
+For more details about the project please visit the [m-m-m.sf.net](http://m-m-m.sourceforge.net).
 
 This is the start page of the projects Wiki.
 
