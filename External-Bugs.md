@@ -45,6 +45,9 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * WORKAROUND [[Can't use slf4j on hosted mode|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!msg/google-web-toolkit/yighPQFjIIc/2k74KEbP-HQJ]]
 * FIXED [[Server class could not be found in the web app|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!topic/google-web-toolkit/fl-vHvCB3gI]]
 
+##Spring
+* [[SPR-1358|https://jira.springsource.org/browse/SPR-1358]] - ${...} placeholders support for import only works on system properties
+
 ##Java
 * [4910812](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812) - Enhance Hot Code Replacement
 * [1059797](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=1059797) - Duplicate Method in Class.getDeclaredMethods() if return type overridden
