@@ -2,10 +2,20 @@
 There is still a lot to do. Here is a rough plan about the next major steps to take.
 ## Client (UI Toolkit)
 * We first will develop the [UiWidget layer](../tree/master/mmm-uit/mmm-uit-widget) with focus on a native GWT implementation
-* <s>We then create the [UiElement layer](../tree/master/mmm-uit/mmm-uit-element) on top of this</s>
-Update: It seems we can put all features including custom extensions directly into the widget layer. This will make it a lot more easy. For the end user. Note: We already had to create an internal layer inside the widget layer that is called UiWidgetAdapter. This way we can solve multi-inhertance problems and also offer lazy and late creation of nativ widgets.
 * We further improve the [Client infrastructure](../tree/master/mmm-client)
 * Based on all of this we can develop the actual client for the [multi-media-manager application](../tree/master/mmm-app)
+
+### UIT-Widget
+Features for [UiWidget layer](../tree/master/mmm-uit/mmm-uit-widget):
+* All standard features of a UI-toolkit
+* HTML5 support for new input fields and access-keys
+* validation support
+* support to switch UiMode (View/Edit)
+* build-in contextual online-help support (developer can apply help texts to widgets, defaults to tooltip if not set, help generates infos from that including validation rules, etc.)
+* advanced print support
+* accessability support (WAI-ARIA, keyboard control, etc.)
+* high-level widgets and patterns
+* support for toolkit independent composed widgets (created with new instead of UiWidgetFactory)
 
 ## Server
 * We have to improve and refactor the [data layer infrastructure](../tree/master/mmm-data) (including simplification - removing view interfaces?)
