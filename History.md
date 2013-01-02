@@ -1,5 +1,6 @@
 # Project History
-
+## 2013-01-02
+Happy new year release of mmm-util-core in version 3.0.0 and mmm-transaction-*/mmm-persistence-* in version 0.9.0.
 ## 2012-07-05
 Migrated codebase, issues and wiki from sourceforge to github as soureforge announced to [retire hosted apps on 2012-09-01](http://sourceforge.net/blog/hosted-apps-retirement/).
 ## 2010-12-07
