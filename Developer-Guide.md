@@ -9,7 +9,7 @@ The project is using [[maven|http://maven.apache.org]] as build- and management-
 * [[Maven-Deploy]]
 
 ## GIT
-For version control we are using GIT. If you are using windows, download and install [[msysgit|http://code.google.com/p/msysgit/]] and [[tortoisegit|http://code.google.com/p/tortoisegit/]].
+For version control we are using GIT. If you are using windows, download and install [[msysgit|http://code.google.com/p/msysgit/]] and [[tortoisegit|http://code.google.com/p/tortoisegit/]]. If you are having trouble that your gitconfig gets lost and git thinks your homedrive is on drive _Z:_ then go to windows environment variables and set _HOME_ to _%USERPROFILE%_.
 On linux just install via package-manager.
 Then check out the entire codebase from https://github.com/m-m-m/mmm.git
 
