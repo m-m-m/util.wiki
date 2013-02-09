@@ -1,11 +1,35 @@
 # Developer Guide
 This project aims to produce high quality software. Therefore it is very important that the code is well designed, documented and tested. No sub-project should be released (as official version) if it has NOT been tested intensively (though it can obviously still have bugs).
+
 ## Maven
 The project is using [[maven|http://maven.apache.org]] as build- and management-tool. Therefore the maven conventions apply to this project. If you are NOT familiar with maven please read the following guides: 
 * [[Getting started|http://maven.apache.org/guides/getting-started/index.html]]
 * [[Project layout|http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html]]
 * [[Maven-Site]]
 * [[Maven-Deploy]]
+
+## GIT
+For version control we are using GIT. If you are using windows, download and install [[msysgit|http://code.google.com/p/msysgit/]] and [[tortoisegit|http://code.google.com/p/tortoisegit/]].
+On linux just install via package-manager.
+Then check out the entire codebase from https://github.com/m-m-m/mmm.git
+
+## Eclipse
+The recommended IDE is [[Eclipse|http://www.eclipse.org]]. After installing (JEE edition) you need to install the following plugins:
+* **m2e** http://download.eclipse.org/technology/m2e/releases/
+* **m2e-wtp** http://download.eclipse.org/m2e-wtp/releases/
+* **gwt** http://dl.google.com/eclipse/plugin/4.2
+* **eclipse-cs** http://eclipse-cs.sf.net/update/
+* **egit** http://download.eclipse.org/egit/updates/
+* **templatevariables** TODO
+* optional: **anyedit** http://andrei.gmxhome.de/eclipse/
+
+### Configuration
+Go to the menu and choose _File > Import_. Then select _General > Preferences_ and click _Next_.
+Click _Browse_ and from the checked out codebase select [[mmm-setup/src/settings/eclipse/mmm.epf|https://github.com/m-m-m/mmm/blob/master/mmm-setup/src/settings/eclipse/mmm.epf]].
+
+### Codebase
+Go to the menu and choose _File > Import_. Then select _Maven > Existing Maven Projects_ and click _Next_.
+Click _Browse_ and select the checked out codebase. From the available projects deselect all via root node and only select all the leaf nodes. Click _Finish_ and proceed.
 
 ## Code Style
 The code produced by this project follows a common code-style. To check these rules, configurations for checkstyle and eclipse are provided (see Setup). Further there are additional rules to follow:
