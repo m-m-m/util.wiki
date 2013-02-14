@@ -31,6 +31,9 @@ Click _Browse_ and from the checked out codebase select [[mmm-setup/src/settings
 Go to the menu and choose _File > Import_. Then select _Maven > Existing Maven Projects_ and click _Next_.
 Click _Browse_ and select the checked out codebase. From the available projects deselect all via root node and only select all the leaf nodes. Click _Finish_ and proceed.
 
+## Architecture
+Please study the _**clickable**_ [[Architecture|http://m-m-m.sourceforge.net/images/Architecture.svg]]. It gives you an overview of the project and contains the most important classes that directly link to their JavaDoc.
+
 ## Code Style
 The code produced by this project follows a common code-style. To check these rules, configurations for checkstyle and eclipse are provided (see Setup). Further there are additional rules to follow:
 * Names for classes and interfaces are english words that describe the type briefly. They are in the typical caml case (e.g. AbstractWidget). Shortcuts and acronyms are NOT capitalized as part of names (e.g.``XmlUtil`` and not <tt><s>XMLUtil</s></tt>).
