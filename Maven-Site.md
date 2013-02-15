@@ -8,4 +8,4 @@ In order to build the [[projects maven site|http://m-m-m.sourceforge.net/]] foll
 * create a new shell at sourceforge
 ``ssh -t hohwille,m-m-m@shell.sourceforge.net create``
 * synchronize the result to sourceforge (in ``ssh-agent bash`` with ``ssh-add`` to private key)
-``rsync -rvzP --chmod=a+r,g+r --delete <source> hohwille@shell.sourceforge.net:./htdocs/``
+``rsync -rvzP --chmod=a+r,g+r --delete <source>/ hohwille@shell.sourceforge.net:./htdocs/``
