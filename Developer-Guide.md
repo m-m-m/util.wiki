@@ -6,8 +6,8 @@ The project is using [maven](http://maven.apache.org) as build- and management-t
 
 * [Getting started](http://maven.apache.org/guides/getting-started/index.html)
 * [Project layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
-* [Maven-Site]
-* [Maven-Deploy]
+* [[Maven-Site]]
+* [[Maven-Deploy]]
 
 ## GIT
 For version control we are using GIT. If you are using windows, download and install [msysgit](http://code.google.com/p/msysgit/) and [tortoisegit](http://code.google.com/p/tortoisegit/). If you are having trouble that your gitconfig gets lost and git thinks your homedrive is on drive _Z:_ then go to windows environment variables and set _HOME_ to _%USERPROFILE%_.
