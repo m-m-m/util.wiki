@@ -2,21 +2,26 @@
 This project aims to produce high quality software. Therefore it is very important that the code is well designed, documented and tested. No sub-project should be released (as official version) if it has NOT been tested intensively (though it can obviously still have bugs).
 
 ## Maven
-The project is using [[maven|http://maven.apache.org]] as build- and management-tool. Therefore the maven conventions apply to this project. If you are NOT familiar with maven please read the following guides: 
-* [[Getting started|http://maven.apache.org/guides/getting-started/index.html]]
-* [[Project layout|http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html]]
-* [[Maven-Site]]
-* [[Maven-Deploy]]
+The project is using [maven](http://maven.apache.org) as build- and management-tool. Therefore the maven conventions apply to this project. If you are NOT familiar with maven please read the following guides: 
+
+* [Getting started](http://maven.apache.org/guides/getting-started/index.html)
+* [Project layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+* [Maven-Site]
+* [Maven-Deploy]
 
 ## GIT
-For version control we are using GIT. If you are using windows, download and install [[msysgit|http://code.google.com/p/msysgit/]] and [[tortoisegit|http://code.google.com/p/tortoisegit/]]. If you are having trouble that your gitconfig gets lost and git thinks your homedrive is on drive _Z:_ then go to windows environment variables and set _HOME_ to _%USERPROFILE%_.
+For version control we are using GIT. If you are using windows, download and install [msysgit](http://code.google.com/p/msysgit/) and [tortoisegit](http://code.google.com/p/tortoisegit/). If you are having trouble that your gitconfig gets lost and git thinks your homedrive is on drive _Z:_ then go to windows environment variables and set _HOME_ to _%USERPROFILE%_.
 On linux just install via package-manager.
-Then check out the entire codebase from https://github.com/m-m-m/mmm.git
+Then check out the entire codebase from 
+https://github.com/m-m-m/mmm.git
 
 ## Eclipse
-The recommended IDE is [[Eclipse|http://www.eclipse.org]]. After installing (JEE edition) you need to install the following plugins:
+The recommended IDE is [Eclipse](http://www.eclipse.org).
+After installing (JEE edition) you need to install the following plugins:
+
 * **m2e** http://download.eclipse.org/technology/m2e/releases/
 * **m2e-wtp** http://download.eclipse.org/m2e-wtp/releases/
+* **m2e-tycho** http://repository.tesla.io:8081/nexus/content/sites/m2e.extras/m2eclipse-tycho/0.6.0/N/0.6.0.201207302152/
 * **gwt** http://dl.google.com/eclipse/plugin/4.2
 * **eclipse-cs** http://eclipse-cs.sf.net/update/
 * **egit** http://download.eclipse.org/egit/updates/
@@ -25,17 +30,19 @@ The recommended IDE is [[Eclipse|http://www.eclipse.org]]. After installing (JEE
 
 ### Configuration
 Go to the menu and choose _File > Import_. Then select _General > Preferences_ and click _Next_.
-Click _Browse_ and from the checked out codebase select [[mmm-setup/src/settings/eclipse/mmm.epf|https://github.com/m-m-m/mmm/blob/master/mmm-setup/src/settings/eclipse/mmm.epf]].
+Click _Browse_ and from the checked out codebase select [mmm-setup/src/settings/eclipse/mmm.epf](https://github.com/m-m-m/mmm/blob/master/mmm-setup/src/settings/eclipse/mmm.epf).
 
 ### Codebase
 Go to the menu and choose _File > Import_. Then select _Maven > Existing Maven Projects_ and click _Next_.
 Click _Browse_ and select the checked out codebase. From the available projects deselect all via root node and only select all the leaf nodes. Click _Finish_ and proceed.
 
 ## Architecture
-Please study the _**clickable**_ [[Architecture|http://m-m-m.sourceforge.net/images/Architecture.svg]]. It gives you an overview of the project and contains the most important classes that directly link to their JavaDoc.
+Please study the _**clickable**_ [Architecture](http://m-m-m.sourceforge.net/images/Architecture.svg).
+It gives you an overview of the project and contains the most important classes that directly link to their JavaDoc.
 
 ## Code Style
 The code produced by this project follows a common code-style. To check these rules, configurations for checkstyle and eclipse are provided (see Setup). Further there are additional rules to follow:
+
 * Names for classes and interfaces are english words that describe the type briefly. They are in the typical caml case (e.g. AbstractWidget). Shortcuts and acronyms are NOT capitalized as part of names (e.g.``XmlUtil`` and not <tt><s>XMLUtil</s></tt>).
 * There are no artificial conventions for names of interfaces (like ``I`` as prefix or ``IF`` as suffix). The interfaces should have the nice names while implementations may be named artificial (``*Impl``).
 * The code should be well documented using javadoc. It does NOT help just to satisfy checkstyle with some generated javadoc nonsense. Please help to maintain the javadoc of the code and make it precise. Make intensive use of the ``{@link FooClass}`` constructs to specify what you are talking about.
@@ -58,6 +65,7 @@ The projects package namespace is ``net.sf.mmm``. All packages should be sub-pac
 Each of these sub-packages may be devided into further sub-sub-packages (say ``net.sf.mmm.foo.api.bar``) if desireable according to size and complexity. The implementation (``net.sf.mmm.foo.impl``) can be bundled in a seperate module. In such case the ``api`` and base is typically bundled in an api module (``mmm-foo-api``) while the ``impl`` is in a separate module (``mmm-foo-impl``). Within ``mmm-util`` the ``impl`` will NOT be separated while it should be separated in other modules. If there are multiple implementations for different aspects that each consist of various classes, they should be separated as well. This applies for java-packages (``net.sf.mmm.foo.impl.aspect1``) as well as for modules (``mmm-foo-impl-aspect1``).
 Users should only use the API what can easily be checked via the import statements (should contain ``api``, should NOT contain ``base`` and especially NOT ``impl``). This NOT only applies to external users but also to other code of this project, though NOT always possible. A container framework is (to be) used for creating instances of API interfaces. Test-cases or very simple applications may directly create and setup implementations (from an ``impl``) package if using such framework would be overdosed.
 The following table illustrates which packages (first column) may reference (import) which other packages (top-row). With reference we are NOT talking about JavaDoc ``@link`` tags. 
+
 <table border="0" class="bodyTable">
   <tr>
     <th align="right">reference -&gt;</th>
