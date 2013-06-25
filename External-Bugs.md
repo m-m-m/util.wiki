@@ -43,7 +43,9 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 ##GWT
 
 * RESOLVED [6919](http://code.google.com/p/google-web-toolkit/issues/detail?id=6919) - Compliation time java.lang.IncompatibleClassChangeError
-* [3404](http://code.google.com/p/google-web-toolkit/issues/detail?id=3404) - Support Class.getSimpleName()
+* FIXED [3404](http://code.google.com/p/google-web-toolkit/issues/detail?id=3404) - Support Class.getSimpleName()
+* [8220](code.google.com/p/google-web-toolkit/issues/detail?id=8220) - Support for java.lang.reflect.Type
+* [7224](http://code.google.com/p/google-web-toolkit/issues/detail?id=7224) - Upgrade Jetty dependency
 * [5068](code.google.com/p/google-web-toolkit/issues/detail?id=5068) - Please add support for Object#clone()
 * WORKAROUND [[Can't use slf4j on hosted mode|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!msg/google-web-toolkit/yighPQFjIIc/2k74KEbP-HQJ]]
 * FIXED [Server class could not be found in the web app](https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!topic/google-web-toolkit/fl-vHvCB3gI)
