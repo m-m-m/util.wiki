@@ -58,3 +58,6 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 
 * [4910812](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812) - Enhance Hot Code Replacement
 * [1059797](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=1059797) - Duplicate Method in Class.getDeclaredMethods() if return type overridden
+
+##Web-Technology (Browsers)
+* [152375](https://code.google.com/p/chromium/issues/detail?id=152375) - Add drop down toggle on input tag with datalist, see also [here](http://stackoverflow.com/questions/16133661/programmatically-make-datalist-of-inputtype-url-appear-with-javascript).
