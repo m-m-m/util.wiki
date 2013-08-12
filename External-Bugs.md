@@ -62,6 +62,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 
 ##Validation
 * [BVAL-252](https://hibernate.atlassian.net/browse/BVAL-252) - Improve support for the creation of constraint libraries
+* [BVAL-225](https://hibernate.atlassian.net/browse/BVAL-225) - Propose ability to provide default resource bundles (for a constraint definition provider)
 
 ##Web-Technology (Browsers)
 * [152375](https://code.google.com/p/chromium/issues/detail?id=152375) - Add drop down toggle on input tag with datalist, see also [here](http://stackoverflow.com/questions/16133661/programmatically-make-datalist-of-inputtype-url-appear-with-javascript).
