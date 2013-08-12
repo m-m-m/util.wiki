@@ -12,6 +12,9 @@ Here you will find:
 * [milestones](issues/milestones)
 * [sourcecode](.)
 
+Announcements:
+* We moved to javax.validation and now have a smooth integration. Therefore we dropped our own implementation causing some tears for the effort that was wasted and the features we loose (our advanced NLS, flexible validators decoupled from annotations) but therefore we now have the complete JSR 303 standard.
+
 For the wiki pages (see TitleIndex) here are some entry points:
 * [ExternalBugs](wiki/ExternalBugs)
 * [LoggerApis](wiki/LoggerApis)
