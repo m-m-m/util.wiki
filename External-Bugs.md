@@ -50,6 +50,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [4549](http://code.google.com/p/google-web-toolkit/issues/detail?id=4549) - request for HasInputHandlers (onInput event)
 * WORKAROUND [[Can't use slf4j on hosted mode|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!msg/google-web-toolkit/yighPQFjIIc/2k74KEbP-HQJ]]
 * FIXED [Server class could not be found in the web app](https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!topic/google-web-toolkit/fl-vHvCB3gI)
+* [3042](https://code.google.com/p/google-web-toolkit/issues/detail?id=3042) - RichTextToolbar not in GWT
 
 ##Spring
 
