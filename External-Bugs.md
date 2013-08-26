@@ -52,6 +52,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [Server class could not be found in the web app](https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!topic/google-web-toolkit/fl-vHvCB3gI)
 * [3042](https://code.google.com/p/google-web-toolkit/issues/detail?id=3042) - RichTextToolbar not in GWT
 * [1971](http://code.google.com/p/google-web-toolkit/issues/detail?id=1971) - Need table capability in RichTextArea
+
 ##Spring
 
 * [SPR-1358](https://jira.springsource.org/browse/SPR-1358) - ${...} placeholders support for import only works on system properties
