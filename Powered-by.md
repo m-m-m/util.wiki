@@ -22,6 +22,8 @@ Tools and infrastructure supporting mmm:
 * [Findbugs](http://findbugs.sourceforge.net/)
 * [PMD](http://pmd.sourceforge.net/)
 * [SonarQube](http://www.sonarqube.org/) (if we could get a promotion for nemo please get in touch)
+* [Cobertura](http://cobertura.github.io/cobertura/)
+* [EclEmma](http://www.eclemma.org/)
 * [Less](http://lesscss.org/)
 * [Jetty](http://www.eclipse.org/jetty/)
 * [Tomcat](http://tomcat.apache.org/)
