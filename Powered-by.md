@@ -23,6 +23,7 @@ Software mmm is build on top:
 * [Hibernate](http://hibernate.org/) (mainly via JPA)
 * [GWT](http://www.gwtproject.org/) (see also [here](http://code.google.com/p/google-web-toolkit/))
 * [JavaFx](http://docs.oracle.com/javafx/)
+* [Hibernate Validator](http://www.hibernate.org/subprojects/validator.html) (via JSR303)
 * [FontAwesome](http://fortawesome.github.io/Font-Awesome/)
 
 Oh, we forgot your software that we are using? Please do not flame us but just let us know and we will add your software.
