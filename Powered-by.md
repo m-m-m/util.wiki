@@ -27,6 +27,9 @@ Tools and infrastructure supporting mmm:
 * [Tomcat](http://tomcat.apache.org/)
 * [h2](http://www.h2database.com)
 * [c3p0](http://www.mchange.com/projects/c3p0/)
+* [gpg](http://www.gnupg.org/)
+* [openssh](http://www.openssh.org/)
+* [Kitty](http://kitty.9bis.net/)
 * [Notepad++](http://notepad-plus-plus.org/)
 
 Oh, we forgot your software that we are using? Please do not flame us but just let us know and we will add your software.
