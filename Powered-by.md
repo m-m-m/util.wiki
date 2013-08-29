@@ -16,6 +16,8 @@ Tools and infrastructure supporting mmm:
 * [Less](http://lesscss.org/)
 * [Jetty](http://www.eclipse.org/jetty/)
 * [Tomcat](http://tomcat.apache.org/)
+* [h2](http://www.h2database.com)
+* [c3p0](http://www.mchange.com/projects/c3p0/)
 
 Software mmm is build on top:
 * [Java](http://java.com)
