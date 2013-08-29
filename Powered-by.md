@@ -1,5 +1,14 @@
 This project is powered by the the following software. We like to say thanks to everybody working on any of these products!
 
+Software mmm is build on top:
+* [Java](http://java.com)
+* [Spring](http://springframework.org/) (mainly via CDI)
+* [Hibernate](http://hibernate.org/) (mainly via JPA)
+* [GWT](http://www.gwtproject.org/) (see also [here](http://code.google.com/p/google-web-toolkit/))
+* [JavaFx](http://docs.oracle.com/javafx/)
+* [Hibernate Validator](http://www.hibernate.org/subprojects/validator.html) (via JSR303)
+* [FontAwesome](http://fortawesome.github.io/Font-Awesome/)
+
 Tools and infrastructure supporting mmm:
 * [Sourceforge](https://sourceforge.net/)
 * [Github](https://github.com)
@@ -18,14 +27,6 @@ Tools and infrastructure supporting mmm:
 * [Tomcat](http://tomcat.apache.org/)
 * [h2](http://www.h2database.com)
 * [c3p0](http://www.mchange.com/projects/c3p0/)
-
-Software mmm is build on top:
-* [Java](http://java.com)
-* [Spring](http://springframework.org/) (mainly via CDI)
-* [Hibernate](http://hibernate.org/) (mainly via JPA)
-* [GWT](http://www.gwtproject.org/) (see also [here](http://code.google.com/p/google-web-toolkit/))
-* [JavaFx](http://docs.oracle.com/javafx/)
-* [Hibernate Validator](http://www.hibernate.org/subprojects/validator.html) (via JSR303)
-* [FontAwesome](http://fortawesome.github.io/Font-Awesome/)
+* [Notepad++](http://notepad-plus-plus.org/)
 
 Oh, we forgot your software that we are using? Please do not flame us but just let us know and we will add your software.
