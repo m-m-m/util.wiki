@@ -9,6 +9,7 @@
 * [Issues](../issues)
 * [Milestones](../issues/milestones)
 * [[Sourcecode|..]]
+* [[Powerd by|Powered-by]]
 
 Meta-Wiki
 * [[External-Bugs]]
