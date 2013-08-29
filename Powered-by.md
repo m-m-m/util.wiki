@@ -7,7 +7,7 @@ Tools and infrastructure supporting mmm:
 * [Git](http://git-scm.com/)
 * [Maven](http://maven.apache.org/)
 * [Nexus](https://oss.sonatype.org)
-* [Jenkins](http://jenkins-ci.org/) (if you could provide us a hosting service please get in touch)
+* [Jenkins](http://jenkins-ci.org/) (if someone could provide us a hosting service please get in touch)
 * [JUnit](http://junit.org/)
 * [Checkstyle](http://checkstyle.sourceforge.net/)
 * [Findbugs](http://findbugs.sourceforge.net/)
