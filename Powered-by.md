@@ -1,0 +1,28 @@
+This project is powered by the the following software. We like to say thanks to everybody working on any of these products!
+
+Tools and infrastructure supporting mmm:
+* [Sourceforge](https://sourceforge.net/)
+* [Github](https://github.com)
+* [Eclipse](http://www.eclipse.org/)
+* [Git](http://git-scm.com/)
+* [Maven](http://maven.apache.org/)
+* [Nexus](https://oss.sonatype.org)
+* [Jenkins](http://jenkins-ci.org/) (if you could provide us a hosting service please get in touch)
+* [JUnit](http://junit.org/)
+* [Checkstyle](http://checkstyle.sourceforge.net/)
+* [Findbugs](http://findbugs.sourceforge.net/)
+* [PMD](http://pmd.sourceforge.net/)
+* [SonarQube](http://www.sonarqube.org/) (if we could get a promotion for nemo please get in touch)
+* [Less](http://lesscss.org/)
+* [Jetty](http://www.eclipse.org/jetty/)
+* [Tomcat](http://tomcat.apache.org/)
+
+Software mmm is build on top:
+* [Java](http://java.com)
+* [Spring](http://springframework.org/) (mainly via CDI)
+* [Hibernate](http://hibernate.org/) (mainly via JPA)
+* [GWT](http://www.gwtproject.org/) (see also [here](http://code.google.com/p/google-web-toolkit/))
+* [JavaFx](http://docs.oracle.com/javafx/)
+* [FontAwesome](http://fortawesome.github.io/Font-Awesome/)
+
+Oh, we forgot your software that we are using? Please do not flame us but just let us know and we will add your software.
