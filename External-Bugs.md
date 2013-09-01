@@ -3,7 +3,7 @@
 Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
 
 ## Maven
-[MJAVADOC-308](http://jira.codehaus.org/browse/MJAVADOC-308) - OutOfMemoryError (with any heapsize)
+* [MJAVADOC-308](http://jira.codehaus.org/browse/MJAVADOC-308) - OutOfMemoryError (with any heapsize)
 * FIXED [MNG-5181](http://jira.codehaus.org/browse/MNG-5181) - New resolution from local repository is very confusing
 * [MFINDBUGS-81](http://jira.codehaus.org/browse/MFINDBUGS-81) - Unable to provide references to "resources"
 * [MNG-4161](http://jira.codehaus.org/browse/MNG-4161) - possibility to omit version in dependency of same project
