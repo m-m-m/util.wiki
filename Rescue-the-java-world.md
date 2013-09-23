@@ -27,7 +27,7 @@ energy to create a meta-UI-framework in Java. I have put all my experience
 of rich client development into a IMHO great design and started an
 implementation in my open-source project. Please have a look.
 You can get started here to get the philosophy:
-http://m-m-m.sourceforge.net/apidocs/net/sf/mmm/client/ui/api/package-su...
+http://m-m-m.sourceforge.net/apidocs/net/sf/mmm/client/ui/api/package-summary.html
 
 ## Some words about the history of client development in Java
 Java started with Swing as the universal and inter-operable native client technology.
