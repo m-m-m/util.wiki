@@ -57,6 +57,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [3042](https://code.google.com/p/google-web-toolkit/issues/detail?id=3042) - RichTextToolbar not in GWT
 * [1971](http://code.google.com/p/google-web-toolkit/issues/detail?id=1971) - Need table capability in RichTextArea
 * [8323](http://code.google.com/p/google-web-toolkit/issues/detail?id=8323) -  setTabIndex(-1) not working when attached
+* [5252](https://code.google.com/p/google-web-toolkit/issues/detail?id=5252) - java.lang.IncompatibleClassChangeError Found interface com.google.gwt.user.client.Element, but class was expected
 
 ##Spring
 
