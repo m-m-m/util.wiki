@@ -49,6 +49,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [8220](http://code.google.com/p/google-web-toolkit/issues/detail?id=8220) - Support for java.lang.reflect.Type
 * [7224](http://code.google.com/p/google-web-toolkit/issues/detail?id=7224) - Upgrade Jetty dependency
 * [5068](http://code.google.com/p/google-web-toolkit/issues/detail?id=5068) - Please add support for Object#clone()
+* [2732](http://code.google.com/p/google-web-toolkit/issues/detail?id=2732) - TAB escapes modal dialog box and gets stuck at next element
 * [3954](http://code.google.com/p/google-web-toolkit/issues/detail?id=3954) - click handler does not work when sinkevents is used (call to super was made)
 * [4549](http://code.google.com/p/google-web-toolkit/issues/detail?id=4549) - request for HasInputHandlers (onInput event)
 * WORKAROUND [[Can't use slf4j on hosted mode|https://groups.google.com/forum/?hl=kyJf8cf4628f84eda&fromgroups#!msg/google-web-toolkit/yighPQFjIIc/2k74KEbP-HQJ]]
