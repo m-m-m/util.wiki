@@ -14,10 +14,10 @@ The actual question is: Why is there no movement to address the problems in HTML
 To make it clear what I am talking about here are some typical and major issues not addressed properly by web-technology:
 * Why does "overflow: auto" not work on ``tbody`` in a table to make the content scrollable?
 * Why does table not support resizing, sorting and reordering columns?
-* Why does HTML not provide Popups?
+* Why is there no JS API to open an Element as a Popup (with options such as modal, movable, resizable, centered)?
 * Why does HTML not provide Menus?
 * Why does HTML not provide Tabbed Panels?
-* Why does HTML not provide proper Comboboxes? Date and time pickers?
+* Why does HTML not provide proper Comboboxes? Date and time pickers? This is addressed with HTML5 but either not working yet or not addressing the needs (a ComboBox needs to have a button to expand and therefore a different visual appearance than a textbox so the user actually can realize it)
 * Why does HTML not provide Calendars?
 * Why does HTML not provide Trees?
 * Why does HTML not provide Tree-Grids?
