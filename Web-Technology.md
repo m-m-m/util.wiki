@@ -2,9 +2,9 @@ HTML was invented by CERN as an awesome idea and changed the entire world. Since
 
 However, the technology is still painful to build real applications. It was never designed for this purpose and this has not really changed with HTML5. If you see all the awesome things that are already done on the web you may ask: what is the problem?
 The thing is that you can do almost everything with web technology but only by combining very low level constructs and tons of hacks. Using div and span tags you can render small pieces that combine to a large mosaic. But would you implement a complex application UI with X11 or wayland instead of GTK or QT?
-OK, there are lots of frameworks on top of HTML, JavaScript and CSS that also give you this shift but they are...
+OK, there are lots of frameworks on top of HTML, JavaScript and CSS that also give you this shift but they are at least any of the following:
 * buggy
-* do not properly support keyboard-control and accessibility
+* not properly support keyboard-control and accessibility
 * incomplete
 * not free (with free I mean something like ASL 2.0)
 
