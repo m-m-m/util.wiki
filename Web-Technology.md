@@ -28,9 +28,11 @@ You have cool APIs to render 3D graphics but to render a typical list-grid/data-
 
 And have you ever seen the web through the eyes of a blind? Use a screen-reader and try to use a RIA build with one of these JavaScript frameworks. In most cases you will even fail if you still see but unplug your mouse. So there is yet another complex standard added for this WAI-ARIA. So we continue using span and div tags and adding role attributes forcing us to duplicate all existing state attributes into new aria-* attributes.
 
-Further the web is also the successor of the mobile app or what? By mis-using these technologies out batteries are dying because the smartphone browser has to do all these complex stuff to do what could be expressed way more structured, compact and efficient.
+Further the web is also the successor of the mobile app or what? By mis-using these technologies our batteries are dying because the smartphone browser has to do all these complex stuff to do what could be expressed way more structured, compact and efficient.
 
 I tried to get in touch with makers of web-technology but nobody seems to care:
 http://forums.whatwg.org/bb3/viewtopic.php?f=3&t=5138&sid=7711ddeb94d766d246917ec7f940cbd3
+
+Sorry for being so negative here but I am struggling with all this stuff for decades now. Cool improvements have happened so far. However, I still can not understand what is going on with the world from the eyes of a developer and architect. Solutions really addressing the needs of developers such as Silverlight (I am not a fan of MS or .NET) have been washed away with peoples celebrating...
 
 If you know a reason why we are talking about a semantic web and not willing to add semantic tags for every days widgets and features and instead render individual pixels with tags to combine the hole thing, please let me know. I am totally frustrated and lost in space...
