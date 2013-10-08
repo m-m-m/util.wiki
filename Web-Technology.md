@@ -6,6 +6,7 @@ OK, there are lots of frameworks on top of HTML, JavaScript and CSS that also gi
 * buggy
 * do not properly support keyboard-control and accessibility
 * incomplete
+
 So what happens is that people are not happy with such framework and create yet another such framework.
 The actual question is: Why is there no movement to address the problems in HTML/JS/CSS and implement them in the (few) browsers instead of millions of users struggling with the same problems over and over?
 
