@@ -16,13 +16,14 @@ To make it clear what I am talking about here are some typical and major issues 
 * Why does HTML not provide Popups?
 * Why does HTML not provide Menus?
 * Why does HTML not provide Tabbed Panels?
-* Why does HTML not provide proper Comboboxes?
+* Why does HTML not provide proper Comboboxes? Date and time pickers?
 * Why does HTML not provide Calendars?
 * Why does HTML not provide Trees?
 * Why does HTML not provide Tree-Grids?
 * ...
 
 The Web2.0 hype nowadays forces many developer to build real applications with web-technology. But without web-technology supporting the complex widgets required to do so this is a really painful situation. 
+You have cool APIs to render 3D graphics but to render a typical list-grid/data-table what is the most common use-case of any data-driven web-application there is no other support as a plain and nude table offered by HTML.
 
 And have you ever seen the web through the eyes of a blind? Use a screen-reader and try to use a RIA build with one of these JavaScript frameworks. In most cases you will even fail if you still see but unplug your mouse. So there is yet another complex standard added for this WAI-ARIA. So we continue using span and div tags and adding role attributes forcing us to duplicate all existing state attributes into new aria-* attributes.
 
