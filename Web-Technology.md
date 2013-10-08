@@ -22,7 +22,7 @@ To make it clear what I am talking about here are some typical and major issues 
 * Why does HTML not provide Tree-Grids?
 * ...
 
-The Web2.0 hype nowadays forces every developer to build real applications with web-technology. But without web-technology supporting the complex widgets required to do so this is a really painful situation. 
+The Web2.0 hype nowadays forces many developer to build real applications with web-technology. But without web-technology supporting the complex widgets required to do so this is a really painful situation. 
 
 And have you ever seen the web through the eyes of a blind? Use a screen-reader and try to use a RIA build with one of these JavaScript frameworks. In most cases you will even fail if you still see but unplug your mouse. So there is yet another complex standard added for this WAI-ARIA. So we continue using span and div tags and adding role attributes forcing us to duplicate all existing state attributes into new aria-* attributes.
 
