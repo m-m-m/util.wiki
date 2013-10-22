@@ -74,3 +74,6 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 
 ##Web-Technology (Browsers)
 * [152375](https://code.google.com/p/chromium/issues/detail?id=152375) - Add drop down toggle on input tag with datalist, see also [here](http://stackoverflow.com/questions/16133661/programmatically-make-datalist-of-inputtype-url-appear-with-javascript).
+
+##Sonar
+* [SONAR-4536](http://jira.codehaus.org/browse/SONAR-4536) - Use every available "sonar.*" property when running an analysis with Maven
