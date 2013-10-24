@@ -24,6 +24,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [PLXUTILS-37](http://jira.codehaus.org/browse/PLXUTILS-37) - Ability to pick items from a list in a property declaration.
 * [MNG-2496](http://jira.codehaus.org/browse/MNG-2496) - dependencyManagement not used for dependencies in plugin section.
 * [SCM-585](http://jira.codehaus.org/browse/SCM-585) - "repository cannot be null" on ScmManager.makeProviderScmRepository(String, File)
+* [SUREFIRE-478](http://jira.codehaus.org/browse/SUREFIRE-478) - Specifying aggregate plus an outputDirectory results in an empty surefire-report.html file 
 * [JAVANCSS-53](http://jira.codehaus.org/browse/JAVANCSS-53) - Can't parse Java 1.7 code 
 
 ##M2E
