@@ -1,5 +1,3 @@
-# External Bugs
-
 Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
 
 ## Maven and ecosystem
