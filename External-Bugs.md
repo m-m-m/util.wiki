@@ -20,7 +20,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [MNG-2741](http://jira.codehaus.org/browse/MNG-2741) - Meaningless error message: "Error transferring file"
 * FIXED [MSOURCES-44](http://jira.codehaus.org/browse/MSOURCES-44) - If project doesn't contain sources (contains only test sources) source:jar will fail
 * [MECLIPSE-469](http://jira.codehaus.org/browse/MECLIPSE-469) - CLONE -mark contents of "target" directory as derived
-* [MNG-3385](http://jira.codehaus.org/browse/MNG-3385) - PluginManagement does not work for report-plugins
+* FIXED [MNG-3385](http://jira.codehaus.org/browse/MNG-3385) - PluginManagement does not work for report-plugins
 * FIXED [MCHANGES-190](http://jira.codehaus.org/browse/MCHANGES-190) - HTML in changes.xml stopped working
 * [MNG-2172](http://jira.codehaus.org/browse/MNG-2172) - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
 * [PLXUTILS-37](http://jira.codehaus.org/browse/PLXUTILS-37) - Ability to pick items from a list in a property declaration.
