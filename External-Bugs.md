@@ -2,7 +2,7 @@
 
 Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
 
-## Maven
+## Maven and ecosystem
 * [MJAVADOC-308](http://jira.codehaus.org/browse/MJAVADOC-308) - OutOfMemoryError (with any heapsize)
 * [MNG-1683](http://jira.codehaus.org/browse/MNG-1683) - type zip for packaging ?
 * FIXED [MNG-5181](http://jira.codehaus.org/browse/MNG-5181) - New resolution from local repository is very confusing
@@ -26,6 +26,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [PLXUTILS-37](http://jira.codehaus.org/browse/PLXUTILS-37) - Ability to pick items from a list in a property declaration.
 * [MNG-2496](http://jira.codehaus.org/browse/MNG-2496) - dependencyManagement not used for dependencies in plugin section.
 * [SCM-585](http://jira.codehaus.org/browse/SCM-585) - "repository cannot be null" on ScmManager.makeProviderScmRepository(String, File)
+* [JAVANCSS-53](http://jira.codehaus.org/browse/JAVANCSS-53) - Can't parse Java 1.7 code 
 
 ##M2E
 * [382797](https://bugs.eclipse.org/bugs/show_bug.cgi?id=382797) - Getting "Could not transfer artifact" for artifacts already in local repo
