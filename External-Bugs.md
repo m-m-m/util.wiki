@@ -1,7 +1,6 @@
 Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
 
 ## Maven and ecosystem
-* [MJAVADOC-308](http://jira.codehaus.org/browse/MJAVADOC-308) - OutOfMemoryError (with any heapsize)
 * [MNG-1683](http://jira.codehaus.org/browse/MNG-1683) - type zip for packaging ?
 * FIXED [MNG-5181](http://jira.codehaus.org/browse/MNG-5181) - New resolution from local repository is very confusing
 * [MFINDBUGS-81](http://jira.codehaus.org/browse/MFINDBUGS-81) - Unable to provide references to "resources"
@@ -64,7 +63,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [SPR-1358](https://jira.springsource.org/browse/SPR-1358) - ${...} placeholders support for import only works on system properties
 
 ##Java
-
+* [MJAVADOC-308](http://jira.codehaus.org/browse/MJAVADOC-308) - OutOfMemoryError
 * [4910812](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812) - Enhance Hot Code Replacement
 * [1059797](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=1059797) - Duplicate Method in Class.getDeclaredMethods() if return type overridden
 
