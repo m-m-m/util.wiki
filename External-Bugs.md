@@ -36,6 +36,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [29721](http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1155921&group_id=29721) - RequireThis requires adding "this." to static members
 
 ##Eclipse
+* [338759](https://bugs.eclipse.org/bugs/show_bug.cgi?id=338759) -  The 'Suspend all validators' checkbox under Window > Preferences > Validation does not suspend validators
 * [128661](https://bugs.eclipse.org/bugs/show_bug.cgi?id=128661) - Completion on type in javadoc formal references should not add import
 * [383942](https://bugs.eclipse.org/bugs/show_bug.cgi?id=383942) - [formatter] Javadoc formatter bugs (extra whitespaces and wrapped periods)
 * [252120](https://bugs.eclipse.org/bugs/show_bug.cgi?id=252120) - raw type diagnostic not coherent with javac one
