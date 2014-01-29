@@ -79,3 +79,4 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 ##Sonar
 * [SONAR-4536](http://jira.codehaus.org/browse/SONAR-4536) - Use every available "sonar.*" property when running an analysis with Maven
 * [SONAR-2055](http://jira.codehaus.org/browse/SONAR-2055) - Copied rule can't be restored from profile backup
+* [SONAR-1980](http://jira.codehaus.org/browse/SONAR-1980) - When Findbugs is launched but the target/classes directory is empty, the analysis should not fail
