@@ -43,7 +43,6 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * FIXED [281609](https://bugs.eclipse.org/bugs/show_bug.cgi?id=281609) - "Javadoc: Invalid reference" warning for @link to Java package
 
 ##GWT
-
 * RESOLVED [6919](http://code.google.com/p/google-web-toolkit/issues/detail?id=6919) - Compliation time java.lang.IncompatibleClassChangeError
 * FIXED [3404](http://code.google.com/p/google-web-toolkit/issues/detail?id=3404) - Support Class.getSimpleName()
 * [8220](http://code.google.com/p/google-web-toolkit/issues/detail?id=8220) - Support for java.lang.reflect.Type
@@ -60,8 +59,10 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * [5252](https://code.google.com/p/google-web-toolkit/issues/detail?id=5252) - java.lang.IncompatibleClassChangeError Found interface com.google.gwt.user.client.Element, but class was expected
 
 ##Spring
-
 * [SPR-1358](https://jira.springsource.org/browse/SPR-1358) - ${...} placeholders support for import only works on system properties
+
+##Hibernate
+* [HHH-8958](https://hibernate.atlassian.net/browse/HHH-8958) - Hibernate reflection bugs with generics
 
 ##Java
 * [MJAVADOC-308](http://jira.codehaus.org/browse/MJAVADOC-308) - OutOfMemoryError
