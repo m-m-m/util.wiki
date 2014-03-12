@@ -45,7 +45,8 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 ##GWT
 * RESOLVED [6919](http://code.google.com/p/google-web-toolkit/issues/detail?id=6919) - Compliation time java.lang.IncompatibleClassChangeError
 * FIXED [3404](http://code.google.com/p/google-web-toolkit/issues/detail?id=3404) - Support Class.getSimpleName()
-* [8220](http://code.google.com/p/google-web-toolkit/issues/detail?id=8220) - Support for java.lang.reflect.Type
+* FIXED [8220](http://code.google.com/p/google-web-toolkit/issues/detail?id=8220) - Support for java.lang.reflect.Type
+* [1054](http://code.google.com/p/google-web-toolkit/issues/detail?id=1054) -  	Serialize final fields in GWT-RPC
 * [7224](http://code.google.com/p/google-web-toolkit/issues/detail?id=7224) - Upgrade Jetty dependency
 * [5068](http://code.google.com/p/google-web-toolkit/issues/detail?id=5068) - Please add support for Object#clone()
 * [2732](http://code.google.com/p/google-web-toolkit/issues/detail?id=2732) - TAB escapes modal dialog box and gets stuck at next element
