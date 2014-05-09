@@ -9,7 +9,7 @@ This is the start page of the projects Wiki.
 Here you will find:
 * [this wiki](wiki)
 * [issues](issues)
-* [milestones](issues/milestones)
+* [milestones](../issues/milestones)
 * [sourcecode](.)
 
 Announcements:
