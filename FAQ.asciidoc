@@ -1,0 +1,8 @@
+= Frequently Asked Questions (FAQ)
+:toc:
+
+== Q1
+A1
+
+== Q2
+A2
