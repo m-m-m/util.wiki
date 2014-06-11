@@ -1,5 +1,6 @@
-= Frequently Asked Questions (FAQ)
 :toc:
+toc::[]
+= Frequently Asked Questions (FAQ)
 
 == Q1
 A1
