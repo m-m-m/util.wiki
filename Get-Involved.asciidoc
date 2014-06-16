@@ -1,0 +1,14 @@
+= Get Involved
+Great to see you here. The project needs your help. We need people for https://sourceforge.net/p/m-m-m/discussion/development/[discussion], filing or fixing link:../issues[issues], link:..[active development], link:../mmm-l10n[internationalization], etc.
+
+== Overview
+To get an idea and vision about what is the current project goal please read link:Rescue-the-java-world[Rescue the (Java) world]. Please also study the clickable http://m-m-m.sourceforge.net/images/Architecture.svg[Architecture] to get an overview of the entire project.
+
+== Contribute
+In order to contribute get in touch with us and do some of the following things:
+
+* Post to our https://sourceforge.net/p/m-m-m/discussion/development/[development forum].
+* Create or resolve an link:../issues[issue]
+* Create a pull-request
+
+If you are a potential developer, you should also read the link:Developer-Guide[Developer Guide]. 
