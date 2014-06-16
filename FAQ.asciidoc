@@ -8,10 +8,10 @@ The project was initially named _Multi Media Manager_ and the code for this purp
 link:/../m-m-m/multimedia[multimedia repository].
 
 == Where is the mmm?
-See link:../Download[downloads].
+See link:Download[downloads].
 
 == Will mmm ever change its license in later releases?
 Nope. We are are truly open community-based project committed to ASL 2.0. Even we provide specific value for IT business applications there is no company driving the project that is dictating roadmaps or trying to make money out of the code. However, we might once create new modules that can not be licenses under ASL 2.0 due to incompatibilities with other used libraries. In such case we will add a warning to clarify this circumstance.
 
 == How can I contribute?
-See link:../Get-Involved[get involved].
+See link:Get-Involved[get involved].
