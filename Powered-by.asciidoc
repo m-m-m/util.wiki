@@ -1,0 +1,40 @@
+This project is powered by the the following software. We like to say thanks to everybody working on any of these products!
+
+Software mmm is build on top:
+
+* http://java.com[Java]
+* http://spring.io[Spring] (mainly via JSR330 and JSR250)
+* http://hibernate.org[Hibernate] (mainly via JPA)
+* http://www.gwtproject.org[GWT]
+* http://docs.oracle.com/javase/8/javafx/get-started-tutorial/jfx-overview.htm[JavaFx]
+* http://www.hibernate.org/subprojects/validator.html[Hibernate Validator] (via JSR303)
+* http://fortawesome.github.io/Font-Awesome[FontAwesome]
+
+Tools and infrastructure supporting mmm:
+
+* https://sourceforge.net[Sourceforge]
+* https://github.com[Github]
+* http://www.eclipse.org[Eclipse]
+* http://git-scm.com[Git]
+* http://maven.apache.org[Maven]
+* https://oss.sonatype.org[Nexus]
+* http://travis-ci.org[Travis]
+* http://jenkins-ci.org[Jenkins]
+* http://junit.org[JUnit]
+* http://checkstyle.sourceforge.net[Checkstyle]
+* http://findbugs.sourceforge.net[Findbugs]
+* http://pmd.sourceforge.net[PMD]
+* http://www.sonarqube.org[SonarQube] (if we could get a promotion for nemo please get in touch)
+* http://cobertura.github.io/cobertura[Cobertura]
+* http://www.eclemma.org[EclEmma]
+* http://lesscss.org[Less]
+* http://www.eclipse.org/jetty[Jetty]
+* http://tomcat.apache.org[Tomcat]
+* http://www.h2database.com[h2]
+* http://commons.apache.org/proper/commons-dbcp/[dbcp2]
+* http://www.gnupg.org[gpg]
+* http://www.openssh.org[openssh]
+* http://kitty.9bis.net[Kitty]
+* http://notepad-plus-plus.org[Notepad++]
+
+Oh, we forgot your software that we are using? Please do not flame us but just let us know and we will add your software.
