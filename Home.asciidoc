@@ -1,0 +1,27 @@
+# Welcome to the Mature Modular Meta-Framework
+
+The Mature Modular Meta-Framework (mmm) provides modules and best practices for development of (complex) applications. It therefore combines great Java frameworks like http://spring.io[spring], http://hibernate.org[hibernate], http://www.querydsl.com[QueryDSL], http://www.gwtproject.org[GWT], etc. to a holistic solution.
+
+Build status: image:https://travis-ci.org/m-m-m/mmm.svg[build status]
+
+For more details about the project please visit http://m-m-m.sourceforge.net[m-m-m.sf.net].
+
+This is the start page of the projects Wiki.
+
+Here you will find:
+
+* link:.[this wiki]
+* link:../issues[issues]
+* link:../issues/milestones[milestones]
+* link:..[sourcecode]
+
+Announcements:
+
+* We moved to javax.validation and now have a smooth integration. Therefore we dropped our own implementation causing some tears for the effort that was wasted and the features we loose (our advanced NLS, flexible validators decoupled from annotations) but therefore we now have the complete JSR 303 standard.
+
+For the wiki pages (see TitleIndex) here are some entry points:
+
+* link:ExternalBugs[ExternalBugs]
+* link:LoggerApis[LoggerApis]
+* link:SoftwarePatents[SoftwarePatents]
+
