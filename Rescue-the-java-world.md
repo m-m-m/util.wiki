@@ -102,9 +102,7 @@ reasonable effort. It would already be a great help if only the common sense
 is available via a common API. Every UI-toolkit offers buttons, text-input,
 combo-box, etc. But currently we only have implementations like Swing, GWT,
 SmartGWT, GXT, etc. that all have the same things with different APIs.
-Without such API and the chance to switch an implementation no manager or architect
-would even try JavaFX or whatever for a really large project. The future is too
-unsure and open.
+Without such API and switching to another implementation means re-implementing the client from scratch.
 
 I know very well that I can not offer this safety with an open-source codebase but no community.
 But if many others join in and this can become a apache or java.net project or
