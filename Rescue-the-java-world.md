@@ -128,3 +128,9 @@ it is simple, open, has a great Eco-system and an awesome community.
 BTW: Do not be mislead by the name of my OSS project. I wanted to write
 a multi-media-manager but as a seeker of truth I first needed the proper
 infrastructure to build on. This is where I seem to end but I really want to make it happen.
+
+Update: I found some projects with similar goals that I need to contact:
+
+* http://www.sibvisions.com/de/jvx
+* http://www.jseamless.org/app/
+* https://www.playframework.com/documentation/2.0/Samples
