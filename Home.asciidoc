@@ -2,8 +2,6 @@
 
 The Mature Modular Meta-Framework (mmm) provides modules and best practices for development of (complex) applications. It therefore combines great Java frameworks like http://spring.io[spring], http://hibernate.org[hibernate], http://www.querydsl.com[QueryDSL], http://www.gwtproject.org[GWT], etc. to a holistic solution.
 
-Build status: image:https://travis-ci.org/m-m-m/mmm.svg[build status]
-
 For more details about the project please visit http://m-m-m.sourceforge.net[m-m-m.sf.net].
 
 This is the start page of the projects Wiki.
