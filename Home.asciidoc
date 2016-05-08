@@ -15,7 +15,9 @@ Here you will find:
 
 Announcements:
 
-* We moved to javax.validation and now have a smooth integration. Therefore we dropped our own implementation causing some tears for the effort that was wasted and the features we loose (our advanced NLS, flexible validators decoupled from annotations) but therefore we now have the complete JSR 303 standard.
+* We modularized `mmm-util` even further.
+* Have a look at `mmm-util-property` for new cool features.
+* We are working on cool support for OrientDB - have a look at `mmm-orient` in the `orient` repository
 
 For the wiki pages (see TitleIndex) here are some entry points:
 
