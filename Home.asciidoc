@@ -1,27 +1,10 @@
-# Welcome to the Mature Modular Meta-Framework
+= Welcome to mmm-util
 
-The Mature Modular Meta-Framework (mmm) provides modules and best practices for development of (complex) applications. It therefore combines great Java frameworks like http://spring.io[spring], http://hibernate.org[hibernate], http://www.querydsl.com[QueryDSL], http://www.gwtproject.org[GWT], etc. to a holistic solution.
+These libraries are part of the https://github.com/m-m-m/mmm/wiki[Mature Modular Meta-Framework] (mmm) project.
 
-For more details about the project please visit http://m-m-m.sourceforge.net[m-m-m.sf.net].
+To get started have a look at the https://github.com/m-m-m/util/#mmm-util[overview].
 
-This is the start page of the projects Wiki.
+== Branching and versioning
 
-Here you will find:
-
-* link:.[this wiki]
-* link:../issues[issues]
-* link:../issues/milestones[milestones]
-* link:..[sourcecode]
-
-Announcements:
-
-* We modularized `mmm-util` even further.
-* Have a look at `mmm-util-property` for new cool features.
-* We are working on cool support for OrientDB - have a look at `mmm-orient` in the `orient` repository
-
-For the wiki pages (see TitleIndex) here are some entry points:
-
-* link:ExternalBugs[ExternalBugs]
-* link:LoggerApis[LoggerApis]
-* link:SoftwarePatents[SoftwarePatents]
-
+* We maintain releases compatible with Java 1.7 as releases with versions `7.x.y` on the `7.x` branch.
+* On the `master` branch we already work on `8.0.0` release that will only work with Java 1.8+.
