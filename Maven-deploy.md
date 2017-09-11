@@ -4,7 +4,7 @@ In order to deploy project artifacts to [[maven central repo|http://repo1.maven.
 * prepare the release (run tests, remove snapshot versions, etc.). 
 * Edit `pom.xml` and remove `SNAPSHOT` from `net.sf.mmm.util.version`.
 * commit the changes
-* create a tag (git tag -a release/&lt;version> -m 'tagged &lt;version>')
+* create a tag (git tag -a release/&lt;version> -m "tagged &lt;version>")
 * perform a build for deployment (you need the PGP key and pgp/gpg installed)
 ``mvn clean deploy -P mmm.deploy``
 * go to [[https://oss.sonatype.org/]] and login to verify that the deployed bundle appears in the queue
