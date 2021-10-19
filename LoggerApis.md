@@ -12,6 +12,7 @@ There are million of logger APIs around the world:
 * BEA (http://e-docs.bea.com/workshop/docs81/doc/en/portal/java-class/com/beasys/commerce/util/Logger.html)
 * UCAR (http://www.unidata.ucar.edu/software/netcdf/java/docs/ucar/util/Logger.html)
 * JRUNX (http://livedocs.adobe.com/jrun/4/javadocs/jrunx/logger/Logger.html)
+* Reactor (https://github.com/reactor/reactor-core/blob/main/reactor-core/src/main/java/reactor/util/Logger.java) - yes, even in 2017 people are ignorant enough to create their own logger APIs.
 
 So the last thing we need for our project, is creating yet another logger API.
 We need to choose a meta-logger that allows to bridge to common logger implementations such as log4j or java.util.logging.
