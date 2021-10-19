@@ -1,7 +1,7 @@
 There are million of logger APIs around the world:
 * Commons-Logging (http://commons.apache.org/logging/apidocs/org/apache/commons/logging/Log.html)
 * Log4J (http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/Logger.html)
-* Java (http://java.sun.com/j2se/1.4.2/docs/api/java/util/logging/Logger.html)
+* Java (https://docs.oracle.com/en/java/javase/11/docs/api/java.logging/java/util/logging/Logger.html)
 * SLF4J (http://www.slf4j.org/api/org/slf4j/Logger.html)
 * Avalon/Excalibur (http://excalibur.apache.org/apidocs/org/apache/avalon/framework/logger/Logger.html)
 * DNA (http://dna.codehaus.org/apidocs/org/codehaus/dna/class-use/Logger.html)
